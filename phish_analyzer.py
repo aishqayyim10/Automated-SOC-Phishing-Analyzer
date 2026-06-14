@@ -82,7 +82,7 @@ class PhishAnalyzer:
 
     def check_virustotal(self, file_hash):
         """Queries the VirusTotal API to see if the hash is known malware."""
-        if VT_API_KEY == "PASTE_YOUR_API_KEY_HERE" or not VT_API_KEY:
+        if VT_API_KEY == "your_actual_api_key_here" or not VT_API_KEY:
             return "VT API Key Not Set"
 
         url = f"https://www.virustotal.com/api/v3/files/{file_hash}"
@@ -98,7 +98,7 @@ class PhishAnalyzer:
                 data = response.json()
                 stats = data['data']['attributes']['last_analysis_stats']
                 malicious_count = stats['malicious']
-                total_engines = malicious_count + stats['undetected']
+                total_engines = sum(stats.values())
                 
                 if malicious_count > 0:
                     return f"DANGEROUS ({malicious_count}/{total_engines} vendors flagged this)"
