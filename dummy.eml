@@ -1,0 +1,20 @@
+MIME-Version: 1.0
+From: Boss <boss@company.com>
+To: You <you@company.com>
+Subject: URGENT: Wire Transfer Needed
+Date: Sun, 14 Jun 2026 19:00:00 +0800
+Return-Path: <scammer99@freemail.ru>
+Content-Type: multipart/mixed; boundary="BOUNDARY_STRING"
+
+--BOUNDARY_STRING
+Content-Type: text/plain; charset="utf-8"
+
+Please log in here immediately to verify the payment:
+https://secure-login-paypal-update.com/auth
+
+--BOUNDARY_STRING
+Content-Type: text/plain; name="malware_payload.txt"
+Content-Disposition: attachment; filename="malware_payload.txt"
+
+This is a fake malicious file used for testing the SOC tool.
+--BOUNDARY_STRING--
